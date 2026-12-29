@@ -55,6 +55,69 @@ These archives are open to research. Out of consideration for the author's famil
 
 The folder names are those given by Mathieu Roy, partly in French. English translations are in parentheses. The archives have 19 folders, and three files stand outside them: the bibliography of Mathias E. Mnyampala, and the two images of the handwritten list by Charles M. Mnyampala.
 
+```text
+Digital archives of Mathias E. Mnyampala  (1,674 files)
+├── AZIMIO LA ARUSHA NA MANDIKO MATAKATIFU/  [ala]  (61 files)
+│   ├── 60 files directly in this folder
+│   └── contenu du dossier original/  (1 file)
+├── DIWANI YA LAMBERT/  [dyl]  (43 files)
+├── DIWANI YA MNYAMPALA/  (3 files)
+│   ├── 1 file directly in this folder
+│   └── DIWANI YA MNYAMPALA (MARY MANGWELA)/  (2 files)
+├── DOCUMENTS ADMINISTRATIFS ET INFO ETAT CIVIL DE MNYAMPALA/  (10 files)
+├── FASILI JOHARI YA MASHAIRI/  [fjm]  (267 files)
+│   ├── manuscrit page par page/  (115 files)
+│   ├── manuscrit deux pages par vue/  (52 files)
+│   ├── premiere_prise_de_vue/  (49 files)
+│   └── tapuscrit/  (51 files)
+├── HAZINA YA WASHAIRI/  [hyw]  (190 files)
+│   ├── 189 files directly in this folder
+│   └── couverture/  (1 file)
+├── IMAGES ARCHIVES MNYAMPALA ET CERTIFICATS/  (124 files)
+│   ├── 68 files directly in this folder
+│   ├── RETOUCHE/  (1 file)
+│   └── août 08/  (55 files)
+├── KITO CHA HEKIMA II/  [kii]  (29 files)
+├── MAHADHI YA KISWAHILI/  [myk]  (43 files)
+│   ├── 23 files directly in this folder
+│   └── premiere_prise_de_vue/  (20 files)
+├── MAISHA NI KUGHARIMIA/  [mnk]  (154 files)
+│   ├── 68 files directly in this folder
+│   ├── deux pages par prise/  (40 files)
+│   └── tapuscrit/  (46 files)
+├── MAISHA YA SHEIKH AMRI ABEDI KALUTA/  [mys]  (67 files)
+│   ├── 64 files directly in this folder
+│   └── contenu du dossier original/  (3 files)
+├── MASHAIRI YA HEKIMA NA MALUMBANO YA USHAIRI/  [myh]  (54 files)
+│   ├── Livret imprimé/  (13 files)
+│   ├── Tapuscrit/  (33 files)
+│   └── Introduction de Julius K. Nyerere et correspondance avec M. E. Mnyampala/  (8 files)
+├── MASHAIRI YA VIDATO/  [myv]  (115 files)
+│   ├── 21 files directly in this folder
+│   ├── enveloppe complète numérotée/  (47 files)
+│   └── enveloppe complète/  (47 files)
+├── MTEMI MAZENGO IMAGES ET BROCHURE/  [mmd]  (62 files)
+├── NGONJERA ZA UKUTA I/  (104 files)
+├── NGONJERA ZA UKUTA KITABU CHA PILI JUU YA AZIMIO LA ARUSHA/  [nII]  (51 files)
+│   ├── 25 files directly in this folder
+│   └── premiere_prise_de_vue/  (26 files)
+├── TAALUMA YA KISWAHILI/  [tyk]  (220 files)
+│   ├── 51 files directly in this folder
+│   ├── tapuscrit 2/  (43 files)
+│   ├── manuscrit/  (74 files)
+│   ├── premiere_prise_de_vue/  (28 files)
+│   └── autre tapuscrit/  (24 files)
+├── UFASAHA WA KISWAHILI/  [uwk]  (47 files)
+│   ├── 26 files directly in this folder
+│   └── premiere_prise_de_vue/  (21 files)
+├── UGOGO NA ARDHI YAKE/  [una]  (27 files)
+├── Bibliographie détaillée de Mathias E. Mnyampala.docx
+├── ORODHA1.JPG
+└── ORODHA2.JPG
+```
+
+The same folders, with their English translations:
+
 1. **AZIMIO LA ARUSHA NA MANDIKO MATAKATIFU** (The Arusha Declaration and the Holy Scriptures), code `ala`: 61 files
     - files placed directly in this folder, outside its subfolders: 60
     - contenu du dossier original (contents of the original folder): 1
