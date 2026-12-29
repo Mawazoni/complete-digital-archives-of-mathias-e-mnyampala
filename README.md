@@ -198,8 +198,8 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 
 ### *Ugogo na Ardhi Yake*, Ugogo and Its Land (`una`)
 
-- Text: geography of the Ugogo region, by Mathias E. Mnyampala, dated August 10, 1961.
-- Status: listed as unpublished in the thesis (p. 775). Published in 2014, edited by Aurélia Ferrari and Mathieu Roy, ISBN 979-10-92789-20-1. [Record of the book](https://doi.org/10.5281/zenodo.19738988).
+- Text: geography of the Ugogo region, by Mathias E. Mnyampala, dated August 18, 1961.
+- Status: listed as unpublished in the thesis (p. 775). Published in 2014, edited by Aurélia Ferrari and Mathieu Roy, ISBN 979-10-92789-20-1. [Record of the book](https://doi.org/10.5281/zenodo.19738988). [Images of the manuscript on Zenodo](https://doi.org/10.5281/zenodo.25771418).
 
 ### *Azimio la Arusha na Maandiko Matakatifu*, The Arusha Declaration and the Holy Scriptures (`ala`)
 
@@ -216,7 +216,7 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 ### *Mahadhi ya Kiswahili*, The Rhythm of Kiswahili (`myk`)
 
 - Text: poetry by Mathias E. Mnyampala, dated January 12, 1967.
-- Status: unpublished (thesis, p. 774).
+- Status: unpublished (thesis, p. 774). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771956).
 
 ### *Mashairi ya Vidato*, poems with stanzaic chaining (`myv`)
 
@@ -234,35 +234,35 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 
 - Text: dictionary of poetry by Mathias E. Mnyampala. The title page mentions Mpanda, Tanganyika.
 - Held: manuscript and several typescripts.
-- Status: published by UKUTA, 1966 according to Kyamba (2022); edition not seen. The thesis supposes that it was published, after Mulokozi and Sengo (1995, pp. 47–48), and saw no edition (p. 769, note 290).
+- Status: published by UKUTA, 1966 according to Kyamba (2022); edition not seen. The thesis supposes that it was published, after Mulokozi and Sengo (1995, pp. 47–48), and saw no edition (p. 769, note 290). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771949).
 
 ### *Fasili Johari ya Mashairi*, Definitions, the Jewel of Poems (`fjm`)
 
 - Text: treatise on poetry by Mathias E. Mnyampala.
 - Held: manuscript and typescript.
-- Status: published in 1964, Dar es Salaam, printed by Thakers, 83 pp. (thesis, p. 769).
+- Status: published in 1964, Dar es Salaam, printed by Thakers, 83 pp. (thesis, p. 769). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771920).
 
 ### *Mashairi ya Hekima na Malumbano ya Ushairi*, Poems of Wisdom and Poetic Debates (`myh`)
 
 - Text: poems by several poets, collected by Mathias E. Mnyampala, with an introduction by Julius K. Nyerere.
 - Held: typescript, printed booklet (myhp), introduction (myhp_jkn) and Mnyampala's reply to Nyerere (myhp_mem).
-- Status: published at the author's expense, printed by Thakers, Dar es Salaam, around 1965 (thesis, p. 769, note 288).
+- Status: published at the author's expense, printed by Thakers, Dar es Salaam, around 1965 (thesis, p. 769, note 288). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25772049).
 
 ### *Kito cha Hekima II*, Gem of Wisdom II (`kii`)
 
 - Text: proverbs with explanations, by Mathias E. Mnyampala. The title page announces 386 proverbs. The preface is dated January 1969.
-- Status: published according to the thesis (p. 771, note 293); edition not seen.
+- Status: published according to the thesis (p. 771, note 293); edition not seen. [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771997).
 
 ### *Diwani ya Lambert*, Lambert's Diwani (`dyl`)
 
 - Text: poems by Harold E. Lambert, revised and commented on by Mathias E. Mnyampala.
 - Status of the book: *Diwani ya Lambert*, Lambert's Diwani, was published in 1971 by the East African Literature Bureau, Nairobi, xii-50 pp., edited by Mathias E. Mnyampala.
-- Held: the archives hold something different, the typescript corrected by Mathias E. Mnyampala before publication. This corrected typescript has not been published. It is listed with the unpublished works in the thesis (p. 775).
+- Held: the archives hold something different, the typescript corrected by Mathias E. Mnyampala before publication. This corrected typescript has not been published. It is listed with the unpublished works in the thesis (p. 775). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771883).
 
 ### *Maisha ya Sheikh Amri Abedi Kaluta*, The Life of Sheikh Amri Abedi Kaluta (`mys`)
 
 - Text: biography by Mathias E. Mnyampala. The preface is dated July 8, 1967.
-- Status: published in 2011 as *Historia ya Hayati Sheikh Kaluta Amri Abedi (1924-1964)*, Ahmadiyya Printing Press, Dar es Salaam, 109 pp. Charles M. Mnyampala decided to look for the Sheikh's descendants, and Mathieu Roy accompanied him in this search (thesis, p. 772, note 295).
+- Status: published in 2011 as *Historia ya Hayati Sheikh Kaluta Amri Abedi (1924-1964)*, Ahmadiyya Printing Press, Dar es Salaam, 109 pp. Charles M. Mnyampala decided to look for the Sheikh's descendants, and Mathieu Roy accompanied him in this search (thesis, p. 772, note 295). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25772038).
 
 ### *Historia ya Maisha ya Mtemi Mazengo wa Dodoma*, The Life of Mtemi Mazengo of Dodoma (`mmd`)
 
@@ -273,7 +273,7 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 ### *Ngonjera za UKUTA*, dialogue poems, Books One and Two (`nII` for Book Two)
 
 - Text: dialogue poems (*ngonjera*) by Mathias E. Mnyampala. UKUTA is the association for the standardization of Kiswahili and poetry in Tanzania.
-- Status: published by Oxford University Press, Dar es Salaam, in 1970 and 1971 (thesis, p. 770). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-ngonjera).
+- Status: published by Oxford University Press, Dar es Salaam, in 1970 and 1971 (thesis, p. 770). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-ngonjera). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25772083).
 
 ### *Diwani ya Mnyampala*, Mnyampala's Diwani (no code)
 
