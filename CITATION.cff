@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "To cite this description of the archives, please use this reference."
+title: "The Complete Digital Archives of Mathias E. Mnyampala (1917–1969): Description and Inventory"
+abstract: "Description and inventory of the complete digital archives of Mathias E. Mnyampala (1917–1969), Tanzanian poet, writer and jurist who wrote in Kiswahili: history of the archives, folder tree, leaf codes, and status of each work."
+authors:
+  - family-names: Roy
+    given-names: Mathieu
+    affiliation: DL2A
+    orcid: "https://orcid.org/0000-0001-7684-4355"
+doi: "10.5281/zenodo.25769668"
+date-released: 2026-12-29
+repository-code: "https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala"
+license: CC-BY-4.0
+keywords:
+  - Mathias E. Mnyampala
+  - Mnyampala archives
+  - complete digital archives
+  - Nyaraka za Mathias Mnyampala za Kielektroniki
+  - Swahili poetry
+  - Swahili literature
+  - Kiswahili
+  - Tanzania
+  - Dodoma
+  - manuscripts
+  - typescripts

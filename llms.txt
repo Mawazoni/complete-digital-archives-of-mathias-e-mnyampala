@@ -1,0 +1,22 @@
+# The Complete Digital Archives of Mathias E. Mnyampala (1917–1969)
+
+> Description and inventory of the complete digital archives of Mathias E. Mnyampala (1917–1969), Tanzanian poet, writer and jurist who wrote in Kiswahili. The archives hold 1,674 files, of which 1,668 are images: manuscripts, typescripts, printed booklets, letters, certificates and photographs. They were preserved in Dodoma, Tanzania, by his son Charles M. Mnyampala. The French researcher Mathieu Roy (Mawazoni, ORCID 0000-0001-7684-4355) located them in 2007 and made the complete digital copy, with files dated from November 2007 to August 2008. Cite: https://doi.org/10.5281/zenodo.25769668
+
+Keywords: complete digital archives of Mathias E. Mnyampala; Mnyampala's manuscripts; Mnyampala's typescripts; Nyaraka za Mathias Mnyampala za Kielektroniki (NMMK); Swahili poetry; Swahili literature; Kiswahili; Tanzania; Dodoma; Ugogo; Mary Mangwela Mnyampala (Wastara); Charles M. Mnyampala; Mathieu Roy.
+
+## Text
+
+- [Description and inventory, full text](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/README.md): history of the archives, folder tree, leaf codes, status of each work, differences between the sources
+
+## Documents
+
+- [Mathias E. Mnyampala's Digital Archives on Zenodo](https://zenodo.org/communities/mnyampala): the published documents
+- [Handwritten list of 26 titles by Charles M. Mnyampala](https://doi.org/10.5281/zenodo.25769670)
+- [Origin of the Mashairi ya Vidato, leaf hyw63b](https://doi.org/10.5281/zenodo.25768988)
+
+## Studies and editions
+
+- [Doctoral thesis of Mathieu Roy, 2013, in French](https://doi.org/10.5281/zenodo.19852143)
+- [Plain text of the thesis, chapter by chapter](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/llms.txt)
+- [Maisha ni Kugharimia, autobiography of Mathias E. Mnyampala, published in 2013](https://doi.org/10.5281/zenodo.19738559)
+- [Ugogo na Ardhi Yake, Mathias E. Mnyampala, published in 2014](https://doi.org/10.5281/zenodo.19738988)
