@@ -256,8 +256,8 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 ### *Diwani ya Lambert*, Lambert's Diwani (`dyl`)
 
 - Text: poems by Harold E. Lambert, revised and commented on by Mathias E. Mnyampala.
-- Held: typescript of his revision.
-- Status: the typescript is listed with the unpublished works in the thesis (p. 775). The book was published in 1971 by the East African Literature Bureau, Nairobi, xii-50 pp., edited by Mathias E. Mnyampala.
+- Status of the book: *Diwani ya Lambert*, Lambert's Diwani, was published in 1971 by the East African Literature Bureau, Nairobi, xii-50 pp., edited by Mathias E. Mnyampala.
+- Held: the archives hold something different, the typescript corrected by Mathias E. Mnyampala before publication. This corrected typescript has not been published. It is listed with the unpublished works in the thesis (p. 775).
 
 ### *Maisha ya Sheikh Amri Abedi Kaluta*, The Life of Sheikh Amri Abedi Kaluta (`mys`)
 
