@@ -1,6 +1,8 @@
 # The Complete Digital Archives of Mathias E. Mnyampala (1917–1969): Description and Inventory
 
-This document describes the complete digital archives of Mathias E. Mnyampala (1917–1969), a Tanzanian poet, writer and jurist who wrote in Kiswahili. The archives were copied in Dodoma, Tanzania, by the French researcher Mathieu Roy, also known as Mawazoni, ORCID [0000-0001-7684-4355](https://orcid.org/0000-0001-7684-4355). They hold 1,674 files, of which 1,668 are images: manuscripts, typescripts, printed booklets, letters, certificates and photographs. In Kiswahili, they are called *Nyaraka za Mathias Mnyampala za Kielektroniki* (NMMK).
+This document describes the complete digital archives of Mathias E. Mnyampala (1917–1969), a Tanzanian poet, writer and jurist who wrote in Kiswahili. The archives were copied in Dodoma, Tanzania, by the French researcher Mathieu Roy, also known as Mawazoni, ORCID [0000-0001-7684-4355](https://orcid.org/0000-0001-7684-4355). They hold 1,674 files, of which 1,668 are images: manuscripts, typescripts, printed booklets, letters, certificates and photographs. In the thesis, the archives are called *Nyaraka za Mathias Mnyampala za Kielektroniki* (NMMK), the electronic records of Mathias Mnyampala. On Zenodo, the community is called *Nyaraka za Kidijiti za Mathias E. Mnyampala*, the digital records of Mathias E. Mnyampala. Both names refer to the same archives.
+
+This is a complete description of the archives, not a complete publication, and no complete publication is planned. Out of consideration for the author's family, the literary texts that have never been distributed are described but not reproduced in full. Only selected documents are available online.
 
 - [History of the archives](#history-of-the-archives)
 - [Who did what](#who-did-what)
