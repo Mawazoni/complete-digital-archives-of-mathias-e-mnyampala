@@ -190,7 +190,6 @@ A leaf code has three letters, for the work, and a number, for the page. For exa
 - In `mnk`, M stands for the manuscript and T for the typescript.
 - In `myh`, p stands for the printed booklet.
 - jkn stands for Julius K. Nyerere, and mem for a reply by Mathias E. Mnyampala.
-- The leaves of *Mashairi ya Vidato* have two numberings, myv and MYV. The numbers are arbitrary.
 - hyw12a to hyw12l show six leaves: page 12, and five leaves inserted before page 13.
 - `kii` is used in the thesis (p. 771, note 293). The files of this folder keep their camera names.
 

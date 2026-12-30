@@ -1,7 +1,7 @@
 ---
 title: "Cover of Mashairi ya Vidato, Jarida la Kiswahili, and Uaminifu"
 author: "Mathias E. Mnyampala"
-document: "cover and two typescript leaves from Mashairi ya Vidato, codes MYV0a, MYV5, and MYV12"
+document: "cover and two typescript leaves from Mashairi ya Vidato, codes myv0a, myv5, and myv12"
 language: Swahili
 language_code: sw
 language_code_iso639_3: swh
@@ -18,7 +18,7 @@ license: CC BY 4.0
 # Cover of *Mashairi ya Vidato*, *Jarida la Kiswahili*, and *Uaminifu*
 
 - Author: Mathias E. Mnyampala
-- Document: cover and two typescript leaves from *Mashairi ya Vidato*, codes MYV0a, MYV5, and MYV12
+- Document: cover and two typescript leaves from *Mashairi ya Vidato*, codes myv0a, myv5, and myv12
 - Image on Zenodo: https://doi.org/10.5281/zenodo.21362077
 
 ## About this transcription
@@ -35,7 +35,7 @@ The cover is a printed form with a handwritten title; the small printing at the 
 
 ## Transcription
 
-### First image: cover, code MYV0a
+### First image: cover, code myv0a
 
 [printed form] TANGANYIKA  
 File No.  
@@ -53,7 +53,7 @@ VIDATO
 
 By MATHIAS MNYAMPALA
 
-### Second image: leaf MYV5
+### Second image: leaf myv5
 
 <u>JARIDA LA KISWAHILI</u>
 
@@ -134,7 +134,7 @@ ambayo ya kusahihisha.
 
 24/2/1967
 
-### Third image: leaf MYV12 of July 18, 1966
+### Third image: leaf myv12 of July 18, 1966
 
 <u>U A M I N I ~~I~~ F U.</u>
 

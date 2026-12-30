@@ -1,7 +1,7 @@
 ---
 title: "Kitung'ati"
 author: "Mathias E. Mnyampala"
-document: "typescript leaf from Mashairi ya Vidato, code MYV12"
+document: "typescript leaf from Mashairi ya Vidato, code myv1"
 language: Swahili
 language_code: sw
 language_code_iso639_3: swh
@@ -18,7 +18,7 @@ license: CC BY 4.0
 # *Kitung'ati*
 
 - Author: Mathias E. Mnyampala
-- Document: typescript leaf from *Mashairi ya Vidato*, code MYV12
+- Document: typescript leaf from *Mashairi ya Vidato*, code myv1
 - Image on Zenodo: https://doi.org/10.5281/zenodo.25627272
 
 ## About this transcription
@@ -31,7 +31,7 @@ The transcription is provided “as is”, without warranty of any kind, includi
 
 ## Difficulties encountered in this document
 
-The ink has spread on many letters. A line in faint handwriting has been added below the first stanza. The lower right edge of the leaf is torn, and other leaves show through: one word of the glossary is cut off at the edge and its last letter is given in square brackets, and the date can be read only in part.
+The ink has spread on many letters. A line in faint handwriting has been added below the first stanza. The lower edge of the leaf is torn, and the date can be read only in part.
 
 ## Transcription
 
@@ -110,7 +110,7 @@ elimu ya kuongoza majeshi yakafaulu katika vita vyao, shabaha yake
 yake haikosi. Akipanga jambo wafuasi wake huamini kuwa watafaulu tu,  
 na kweli hufaulu. <u>Wagee</u>: Wape. <u>Kafupe</u>: Watoto wadogo. <u>Yape</u>: Nyeupe.  
 <u>Wazeme</u>: Makaidi, Mahaini. <u>Ubepari</u>: Mwenye mali nyingi kupita kiasi,  
-Mnyonyaji, Mla riba. <u>Ubwanyenye</u>: Mtu ajitiaye uungwana, ukabail[a]  
+Mnyonyaji, Mla riba. <u>Ubwanyenye</u>: Mtu ajitiaye uungwana, ukabaila na  
 kuwa na mali mengi kujivuna pengine hamfikii Bepari. <u>Ujibari</u>:  
 Kujitenga na jambo.
 

@@ -24,11 +24,11 @@ https://doi.org/10.5281/zenodo.25619251
 
 - myv17_bright.jpg: `d525cb23384adafb9404c458d3cdab2dd232638c4d2e8f6e4dc5e937a5b2e6ab`
 
-## *Kitung'ati*, leaf MYV12
+## *Kitung'ati*, leaf myv1
 
 https://doi.org/10.5281/zenodo.25627272
 
-- MYV12_2008-08-07.JPG: `4cab1753cc6c87caac8c68ddf791159dc280c23ad56a046ca045a213c08805ca`
+- myv1.JPG: `29b1b983a83cdefb38bb12e655159d4711e96d01b9d57a393cb934fc65823d7a`
 
 ## *Dunia*, leaf MYV25
 
