@@ -14,7 +14,9 @@ This is a complete description of the archives, not a complete publication, and 
 - [Other works by Mathias E. Mnyampala](#other-works-by-mathias-e-mnyampala)
 - [Differences between the sources](#differences-between-the-sources)
 - [Transcriptions](#transcriptions)
+- [Data for AI systems and crawlers](#data-for-ai-systems-and-crawlers)
 - [Checksums of the images](#checksums-of-the-images)
+- [Works still unpublished](#works-still-unpublished)
 - [Where to read more](#where-to-read-more)
 - [How to cite](#how-to-cite)
 - [References](#references)
@@ -339,6 +341,16 @@ The [transcriptions](https://github.com/Mawazoni/complete-digital-archives-of-ma
 ## Checksums of the images
 
 The SHA-256 checksums of the published images are listed in [CHECKSUMS.md](https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/blob/main/CHECKSUMS.md), record by record. They allow anyone to verify that a copy is identical to the original file.
+
+## Works still unpublished
+
+To the best of our knowledge, as of December 30, 2026, the following works by Mathias E. Mnyampala, preserved as manuscripts or typescripts, remain unpublished, apart from the extracts reproduced in the thesis of Mathieu Roy and in these archives:
+
+- *Azimio la Arusha na Maandiko Matakatifu*, 1967
+- *Hazina ya Washairi*, 1966
+- *Mahadhi ya Kiswahili*, 1967
+- *Mashairi ya Vidato*, 1966–1967
+- *Ufasaha wa Kiswahili*, 1968
 
 ## Where to read more
 
