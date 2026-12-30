@@ -232,6 +232,7 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 - Text: poems by Mathias E. Mnyampala, 1966 and 1967. One leaf, *Mwungwana*, is by Romuald M. Mella.
 - Held: typescript leaves, from one envelope.
 - Status: unpublished (thesis, p. 774). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-mashairi-ya-vidato).
+- [*Mashairi ya Vidato*: Presentation and Inventory](https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/blob/main/mashairi-ya-vidato/Mashairi_ya_Vidato_Presentation_and_Inventory.md), also [as a PDF on Zenodo](https://doi.org/10.5281/zenodo.25805700).
 
 ### *Ufasaha wa Kiswahili* (`uwk`)
 

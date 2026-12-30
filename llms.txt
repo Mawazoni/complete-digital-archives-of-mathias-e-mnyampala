@@ -25,6 +25,7 @@ Keywords: complete digital archives of Mathias E. Mnyampala; Mnyampala's manuscr
 - [Ndwele sii yaniuma, March 7, 1969](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/last-poems-1969/ndwele-sii-yaniuma.md)
 - [Ndwele imenishika, 1969](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/last-poems-1969/ndwele-imenishika.md)
 - [Miswaada ya Mathias Eugen Mnyampala: list of 26 titles](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/inventory/orodha-ya-miswaada.md)
+- [Mashairi ya Vidato: Presentation and Inventory, in English: the form, its matrix, its history, and the leaves available online](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/mashairi-ya-vidato/Mashairi_ya_Vidato_Presentation_and_Inventory.md)
 - [Dunia, September 18, 1966](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/dunia.md)
 - [Kitung'ati](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/kitungati.md)
 - [Mwungwana](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/mwungwana.md)
