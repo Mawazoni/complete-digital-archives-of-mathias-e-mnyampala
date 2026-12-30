@@ -9,6 +9,31 @@ Keywords: complete digital archives of Mathias E. Mnyampala; Mnyampala's manuscr
 - [Description and inventory, full text](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/README.md): history of the archives, folder tree, leaf codes, status of each work, differences between the sources
 - [SHA-256 checksums of the published images](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/CHECKSUMS.md)
 
+## Transcriptions, made by Claude Opus 5.6 from the images, provided as is
+
+- [Notice and list](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/README.md)
+- [Azimio la Arusha na Maandiko Matakatifu, page 16](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/azimio-la-arusha/azimio-page-16.md)
+- [Azimio la Arusha na Maandiko Matakatifu, page 25](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/azimio-la-arusha/azimio-page-25.md)
+- [Azimio la Arusha na Maandiko Matakatifu, page 26](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/azimio-la-arusha/azimio-page-26.md)
+- [Azimio la Arusha na Maandiko Matakatifu, page 27](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/azimio-la-arusha/azimio-page-27.md)
+- [Azimio la Arusha na Maandiko Matakatifu, page 48](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/azimio-la-arusha/azimio-page-48.md)
+- [Letter from Julius K. Nyerere to Mathias E. Mnyampala about Azimio la Arusha na Maandiko Matakatifu, August 29, 1968](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/azimio-la-arusha/barua-ya-nyerere.md)
+- [Four poems by Mary Mangwela (Wastara), 1958–1959](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/diwani-ya-mnyampala/mashairi-ya-mary-mangwela.md)
+- [Letter from Mary Mangwela to the newspaper Kiongozi, May 17, 1958](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/diwani-ya-mnyampala/barua-ya-mary-mangwela.md)
+- [Hazina ya Washairi, page 1](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/hazina-ya-washairi/hazina-page-1.md)
+- [Hazina ya Washairi, page 63, bottom](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/hazina-ya-washairi/hazina-page-63.md)
+- [Ndwele sii yaniuma, March 7, 1969](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/last-poems-1969/ndwele-sii-yaniuma.md)
+- [Ndwele imenishika, 1969](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/last-poems-1969/ndwele-imenishika.md)
+- [Miswaada ya Mathias Eugen Mnyampala: list of 26 titles](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/inventory/orodha-ya-miswaada.md)
+- [Dunia, September 18, 1966](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/dunia.md)
+- [Kitung'ati](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/kitungati.md)
+- [Mwungwana](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/mwungwana.md)
+- [Tanzania ya Amani, corrected leaf](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/tanzania-ya-amani.md)
+- [Tanzania ya Amani, July 10, 1966](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/tanzania-ya-amani-1966-07-10.md)
+- [Cover of Mashairi ya Vidato, Jarida la Kiswahili, and Uaminifu](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mashairi-ya-vidato/jarida-la-kiswahili-uaminifu.md)
+- [Mtemi Mazengo wa Dodoma, foreword, April 18, 1967](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/mtemi-mazengo/dibaji.md)
+- [Ufasaha wa Kiswahili, foreword, November 25, 1968](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/transcriptions/ufasaha-wa-kiswahili/dibaji.md)
+
 ## Documents
 
 - [Mathias E. Mnyampala's Digital Archives on Zenodo](https://zenodo.org/communities/mnyampala): the published documents

@@ -13,6 +13,7 @@ This is a complete description of the archives, not a complete publication, and 
 - [The works, folder by folder](#the-works-folder-by-folder)
 - [Other works by Mathias E. Mnyampala](#other-works-by-mathias-e-mnyampala)
 - [Differences between the sources](#differences-between-the-sources)
+- [Transcriptions](#transcriptions)
 - [Checksums of the images](#checksums-of-the-images)
 - [Where to read more](#where-to-read-more)
 - [How to cite](#how-to-cite)
@@ -315,6 +316,10 @@ The sources do not always agree. The differences are noted here, without decidin
 - *Kisa cha Mrina Asali*: 1961, Eagle Press, in the thesis. 1957, East African Literature Bureau, in Mulokozi and Sengo (1995, p. 48).
 - *Historia, Mila, na Desturi za Wagogo*: 1954, Eagle Press, in the thesis. An edition of 1950, East African Literature Bureau, is mentioned by Mulokozi and Sengo (1995, p. 48).
 - *Umoja ni Ngome Yetu*, *Sikilizeni Hekima* and the two books in Cigogo are in the thesis. They are in neither list by Charles M. Mnyampala.
+
+## Transcriptions
+
+The [transcriptions](https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/tree/main/transcriptions) folder gives the text of 21 documents whose images are available online on Zenodo, such as leaves of the *Mashairi ya Vidato*, pages of *Azimio la Arusha na Maandiko Matakatifu*, and the last poems of 1969. They are not part of the original archives. They were made from the images by Claude Opus 5.6, an artificial intelligence model developed by Anthropic, at the request of Mathieu Roy, and are provided “as is”, without warranty of any kind. Each file describes the difficulties encountered in the document. Only the images of the original documents are authoritative.
 
 ## Checksums of the images
 
