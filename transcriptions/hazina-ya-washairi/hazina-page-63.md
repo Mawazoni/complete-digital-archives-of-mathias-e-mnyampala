@@ -1,3 +1,20 @@
+---
+title: "Hazina ya Washairi, page 63, bottom"
+author: "Mathias E. Mnyampala, with a text by Salehe Kibwana (Kunguru-Mwoga)"
+document: "typescript page, code hyw63b"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: typewritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.25768988
+license: CC BY 4.0
+---
+
 # *Hazina ya Washairi*, page 63, bottom
 
 - Author: Mathias E. Mnyampala, with a text by Salehe Kibwana (Kunguru-Mwoga)

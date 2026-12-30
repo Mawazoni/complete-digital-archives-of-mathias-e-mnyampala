@@ -1,3 +1,20 @@
+---
+title: "Tanzania ya Amani, corrected leaf"
+author: "Mathias E. Mnyampala"
+document: "typescript leaf from Mashairi ya Vidato, with handwritten corrections, code MYV17"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: typewritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.25619251
+license: CC BY 4.0
+---
+
 # *Tanzania ya Amani*, corrected leaf
 
 - Author: Mathias E. Mnyampala

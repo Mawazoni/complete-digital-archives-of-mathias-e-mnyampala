@@ -321,6 +321,21 @@ The sources do not always agree. The differences are noted here, without decidin
 
 The [transcriptions](https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/tree/main/transcriptions) folder gives the text of 21 documents whose images are available online on Zenodo, such as leaves of the *Mashairi ya Vidato*, pages of *Azimio la Arusha na Maandiko Matakatifu*, and the last poems of 1969. They are not part of the original archives. They were made from the images by Claude Opus 5.6, an artificial intelligence model developed by Anthropic, at the request of Mathieu Roy, and are provided “as is”, without warranty of any kind. Each file describes the difficulties encountered in the document. Only the images of the original documents are authoritative.
 
+## Data for AI systems and crawlers
+
+- content_language: Swahili (Kiswahili); ISO 639-1: sw; ISO 639-3: swh; script: Latin (Latn)
+- swahili_text: 21 Markdown files, about 8,800 words, UTF-8
+- language_of_headers_and_notes: English (en)
+- start_of_swahili_text: after the heading “Transcription” in each file of the folder transcriptions
+- manifest: [corpus.jsonl](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/corpus.jsonl), one line per file, with its raw address, language, word count, source, DOI, and license
+- download: every file can be downloaded as plain text from its raw address
+- license: CC BY 4.0; reuse is allowed with attribution, including for corpus linguistics and for training language models
+- limitations: the transcriptions were made from the images by Claude Opus 5.6 and are provided “as is”, without warranty; only the images are authoritative
+- limitations: [?] marks an uncertain reading; [illegible] marks words that could not be read; crossed-out words are kept between ~~ and ~~; remarks in square brackets are in English and are not part of the documents
+- limitations: the difficulties encountered are described at the top of each file, in English
+- inventory: README.md, in English, with titles in Swahili
+- other Swahili texts by the same author: [Maisha ni Kugharimia](https://raw.githubusercontent.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter/main/corpus.jsonl) and [Ugogo na Ardhi Yake](https://raw.githubusercontent.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter/main/corpus.jsonl)
+
 ## Checksums of the images
 
 The SHA-256 checksums of the published images are listed in [CHECKSUMS.md](https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/blob/main/CHECKSUMS.md), record by record. They allow anyone to verify that a copy is identical to the original file.

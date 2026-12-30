@@ -1,3 +1,20 @@
+---
+title: "Miswaada ya Mathias Eugen Mnyampala: list of 26 titles"
+author: "Charles M. Mnyampala"
+document: "handwritten list, two pages"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: handwritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.25769670
+license: CC BY 4.0
+---
+
 # *Miswaada ya Mathias Eugen Mnyampala*: list of 26 titles
 
 - Author: Charles M. Mnyampala

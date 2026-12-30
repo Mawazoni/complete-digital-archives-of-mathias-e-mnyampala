@@ -1,3 +1,20 @@
+---
+title: "Letter from Mary Mangwela to the newspaper Kiongozi, May 17, 1958"
+author: "Mary Mangwela Mnyampala (Wastara)"
+document: "typewritten letter, code mangwela5"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: typewritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.25636901
+license: CC BY 4.0
+---
+
 # Letter from Mary Mangwela to the newspaper *Kiongozi*, May 17, 1958
 
 - Author: Mary Mangwela Mnyampala (Wastara)

@@ -1,3 +1,20 @@
+---
+title: "Ndwele sii yaniuma, March 7, 1969"
+author: "Mathias E. Mnyampala"
+document: "handwritten poem, two pages"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: handwritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.25772584
+license: CC BY 4.0
+---
+
 # *Ndwele sii yaniuma*, March 7, 1969
 
 - Author: Mathias E. Mnyampala

@@ -1,3 +1,20 @@
+---
+title: "Letter from Julius K. Nyerere to Mathias E. Mnyampala about Azimio la Arusha na Maandiko Matakatifu, August 29, 1968"
+author: "Julius K. Nyerere"
+document: "typewritten letter on State House letterhead, code ala_nyerere"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: typewritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.25636638
+license: CC BY 4.0
+---
+
 # Letter from Julius K. Nyerere to Mathias E. Mnyampala about *Azimio la Arusha na Maandiko Matakatifu*, August 29, 1968
 
 - Author: Julius K. Nyerere

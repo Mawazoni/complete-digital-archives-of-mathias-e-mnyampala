@@ -1,3 +1,20 @@
+---
+title: "Four poems by Mary Mangwela (Wastara), 1958–1959"
+author: "Mary Mangwela Mnyampala (Wastara)"
+document: "four typescript pages"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: typewritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.20068883
+license: CC BY 4.0
+---
+
 # Four poems by Mary Mangwela (Wastara), 1958–1959
 
 - Author: Mary Mangwela Mnyampala (Wastara)

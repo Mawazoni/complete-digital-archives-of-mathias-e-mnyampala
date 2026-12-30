@@ -1,3 +1,20 @@
+---
+title: "Mtemi Mazengo wa Dodoma, foreword, April 18, 1967"
+author: "Mathias E. Mnyampala"
+document: "typescript page with handwritten corrections, code mmd1"
+language: Swahili
+language_code: sw
+language_code_iso639_3: swh
+script: Latn
+language_of_headers_and_notes: English
+writing_of_the_original: handwritten
+transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
+status: provided as is, without warranty; only the image is authoritative
+start_of_transcription: after the heading “Transcription”
+image: https://doi.org/10.5281/zenodo.25636943
+license: CC BY 4.0
+---
+
 # *Mtemi Mazengo wa Dodoma*, foreword, April 18, 1967
 
 - Author: Mathias E. Mnyampala
