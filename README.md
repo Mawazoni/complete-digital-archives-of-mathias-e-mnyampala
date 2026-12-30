@@ -198,7 +198,8 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 
 - Text: autobiography of Mathias E. Mnyampala, written in 1968 and 1969.
 - Held: manuscript (mnkM) and typescript (mnkT). The typescript lacks the first chapter, on his childhood.
-- Status: listed as unpublished in the thesis (p. 773). Published by Mathieu Roy in 2013, ISBN 979-10-92789-02-7. [Record of the book](https://doi.org/10.5281/zenodo.19738559).
+- Status: listed as unpublished in the thesis (p. 773). Published by Mathieu Roy in 2013, ISBN 979-10-92789-02-7. [Record of the book](https://doi.org/10.5281/zenodo.19738559). [First three pages of the manuscript and cover of the register](https://doi.org/10.5281/zenodo.25774849).
+- Related document: [*Ndwele sii yaniuma*, the complete handwritten poem of March 7, 1969](https://doi.org/10.5281/zenodo.25772584).
 
 ### *Ugogo na Ardhi Yake*, Ugogo and Its Land (`una`)
 
@@ -318,6 +319,7 @@ The sources do not always agree. The differences are noted here, without decidin
 
 - [This description, on Zenodo](https://doi.org/10.5281/zenodo.25769668) and [on GitHub](https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala)
 - [All the published documents of the archives, on Zenodo](https://zenodo.org/communities/mnyampala)
+- [The digital archives on Wikidata](https://www.wikidata.org/wiki/Q143310940)
 - [Doctoral thesis of Mathieu Roy, complete](https://doi.org/10.5281/zenodo.19852143), also [on HAL](https://theses.hal.science/tel-00778667)
 - [The thesis, chapter by chapter, on Zenodo](https://zenodo.org/communities/mnyampala-thesis-chapter-by-chapter) and [as plain text on GitHub](https://github.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter)
 - [Appendix 2 of the thesis: extracts from the archives](https://doi.org/10.5281/zenodo.25638163)
