@@ -6,7 +6,7 @@ This is a complete description of the archives, not a complete publication, and 
 
 - [History of the archives](#history-of-the-archives)
 - [Who did what](#who-did-what)
-- [Public mentions of the archives](#public-mentions-of-the-archives)
+- [Public mentions of the archives and of their publication](#public-mentions-of-the-archives-and-of-their-publication)
 - [The files](#the-files)
 - [Folder tree](#folder-tree)
 - [Leaf codes](#leaf-codes)
@@ -39,11 +39,15 @@ Mathieu Roy preserves this digital copy. Backups are held with several independe
 
 In December 2026, Claude Opus 5.6, an artificial intelligence model developed by Anthropic, assisted Mathieu Roy. It inventoried the files, read typescripts by automatic text recognition, compared them with his thesis and books, and drafted the descriptions in English. It did not take, retouch or rename any image. Automatic reading can misread names and dates. Mathieu Roy reviewed the texts before publication and is responsible for them.
 
-## Public mentions of the archives
+## Public mentions of the archives and of their publication
 
 As early as 2009, Xavier Garnier mentioned the autobiography, then an unpublished manuscript, and its presentation by Mathieu Roy at a seminar of the Llacan/CNRS (Garnier, 2009, p. 100, note 25).
 
 On August 7, 2014, the *Tanzania Daily News* (Dar es Salaam) published an article by Emmanuel Ntabaye, "[Someone Save Mnyampala's Manuscripts From the Rot](https://allafrica.com/stories/201408071657.html)." The content of the archives had already been safeguarded. Mathieu Roy had made a complete digital copy of them in Dodoma, with files dated from November 2007 to August 2008, and had studied them in his doctoral thesis, defended in 2013. The autobiography, *Maisha ni Kugharimia*, had been published in 2013.
+
+On September 4, 2015, *Mwananchi* (Dar es Salaam) published an article in Swahili by Stephen Maina, "[Mathias Eugen Mnyampala](https://web.archive.org/web/20200126165319/https://www.mwananchi.co.tz/Kombe-la-Dunia/Mathias-Eugen-Mnyampala/1597604-2858306-c6dus8/index.html)." It names Mathieu Roy's doctoral thesis (2013) among the studies of the poet, and it lists *Maisha ni Kugharimia* (2013) and *Ugogo na Ardhi Yake* (2014) among his books.
+
+On July 21, 2025, Kimani wa Mbogo published a [biographical page in Swahili](https://ushairi.mwanagenzi.com/mathias-e-mnyampala/) on the poet. It says that his family, and especially his granddaughter Neema Mnyampala, preserve his unpublished manuscripts.
 
 ## The files
 
@@ -233,7 +237,7 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 
 - Text: dictionary of poetry by Mathias E. Mnyampala. The title page mentions Mpanda, Tanganyika.
 - Held: manuscript and several typescripts.
-- Status: published by UKUTA, 1966 according to Kyamba (2022); edition not seen. The thesis supposes that it was published, after Mulokozi and Sengo (1995, pp. 47–48), and saw no edition (p. 769, note 290). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771949).
+- Status: the thesis supposes that it was published, after Mulokozi and Sengo (1995, pp. 47–48); edition not seen (p. 769, note 290). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771949).
 
 ### *Fasili Johari ya Mashairi*, Definitions, the Jewel of Poems (`fjm`)
 
@@ -330,8 +334,9 @@ This text is published under the [Creative Commons Attribution 4.0 International
 ## References
 
 - Garnier, X. (2009). Modernités littéraires en Afrique : injonction ou évidence ? *Itinéraires*, 2009-3, 89–101. https://doi.org/10.4000/itineraires.487
-- Kyamba, A. N. (2022). Mchango wa Mathias Mnyampala katika Maendeleo ya Ushairi wa Kiswahili. *Kioo cha Lugha*, 20(1), 130–149. https://doi.org/10.4314/kcl.v20i1.9
+- Kimani wa Mbogo. (2025, July 21). *Mathias E. Mnyampala: Mwandishi na Mchango wake katika Kiswahili*. https://ushairi.mwanagenzi.com/mathias-e-mnyampala/
 - Lambert, H. E. (1971). *Diwani ya Lambert*. East African Literature Bureau.
+- Maina, S. (2015, September 4). Mathias Eugen Mnyampala. *Mwananchi*. https://web.archive.org/web/20200126165319/https://www.mwananchi.co.tz/Kombe-la-Dunia/Mathias-Eugen-Mnyampala/1597604-2858306-c6dus8/index.html
 - Mnyampala, M. E. (2013). *Maisha ni Kugharimia*. DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738559
 - Mnyampala, M. E. (2014). *Ugogo na Ardhi Yake* (A. Ferrari & M. Roy, Eds.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738988
 - Mulokozi, M. M., & Sengo, T. S. Y. (1995). *History of Kiswahili Poetry, A.D. 1000-2000*. Institute of Kiswahili Research, University of Dar es Salaam.
