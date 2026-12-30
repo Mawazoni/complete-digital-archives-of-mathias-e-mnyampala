@@ -6,7 +6,7 @@ This list covers 88 files in 52 records. The file [SHA256SUMS](SHA256SUMS) gives
 
 ## Typescripts of Mary Mangwela Mnyampala (Wastara)
 
-https://doi.org/10.13140/RG.2.1.4219.4809
+https://zenodo.org/records/20068883
 
 - mangwela.pdf: `051bb46dc54e605a86f6db7eb7098b1a57e0cca8e44b1a11078c7cf1b8a68e4c`
 

@@ -11,7 +11,7 @@ writing_of_the_original: typewritten
 transcribed_by: Claude Opus 5.6 (Anthropic), from the digital image
 status: provided as is, without warranty; only the image is authoritative
 start_of_transcription: after the heading “Transcription”
-image: https://doi.org/10.13140/RG.2.1.4219.4809
+image: https://zenodo.org/records/20068883
 license: CC BY 4.0
 ---
 
@@ -19,7 +19,7 @@ license: CC BY 4.0
 
 - Author: Mary Mangwela Mnyampala (Wastara)
 - Document: four typescript pages
-- Image on Zenodo: https://doi.org/10.13140/RG.2.1.4219.4809
+- Image on Zenodo: https://zenodo.org/records/20068883
 
 ## About this transcription
 
