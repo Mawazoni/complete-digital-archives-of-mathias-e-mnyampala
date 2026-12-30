@@ -11,7 +11,6 @@ This is a complete description of the archives, not a complete publication, and 
 - [Folder tree](#folder-tree)
 - [Leaf codes](#leaf-codes)
 - [The works, folder by folder](#the-works-folder-by-folder)
-- [Poets named in *Hazina ya Washairi*](#poets-named-in-hazina-ya-washairi)
 - [Other works by Mathias E. Mnyampala](#other-works-by-mathias-e-mnyampala)
 - [Differences between the sources](#differences-between-the-sources)
 - [Checksums of the images](#checksums-of-the-images)
@@ -218,7 +217,6 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 
 - Text: poems by several poets, collected and commented on by Mathias E. Mnyampala. His preface, dated February 14, 1966, says that they were composed between 1935 and 1965 and copied from newspapers with their agreement. He adds poems of his own, with stanzaic chaining (*Mashairi ya Vidato*), and a glossary.
 - Held: typescript.
-- Poets: [the 50 poets named in the typescript](#poets-named-in-hazina-ya-washairi).
 - Status: unpublished (thesis, p. 774). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-hazina-ya-washairi).
 
 ### *Mahadhi ya Kiswahili*, The Rhythm of Kiswahili (`myk`)
@@ -289,84 +287,6 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 - Status: published in 1963, Dar es Salaam, East African Literature Bureau, 156 pp. Published again in 1965, Nairobi, Kenya Literature Bureau (thesis, p. 768). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-diwani-ya-mnyampala).
 
 Two folders are not tied to one work. The first holds photographs, certificates and other documents: [photographs and documents on Zenodo](https://zenodo.org/communities/mnyampala-photographs-documents). The second holds administrative and civil-status documents, such as the [personal record form of 1956](https://doi.org/10.5281/zenodo.25636590).
-
-## Poets named in *Hazina ya Washairi*
-
-*Hazina ya Washairi*, The Treasure of the Poets, brings together the poets who answered one another in newspapers such as *Mambo Leo* and *Ngurumo*. Mathias E. Mnyampala introduces each of them by name, and often gives a pen name, a place and a date. This list names 50 poets, in the order of the debates. Each name is given as it is typed, with a leaf where it can be read.
-
-### The talisman of one hundred shillings (*Hirizi ya shillingi mia*), 1935–1936
-
-- Mzee Waziri (pen name: Mbega), Kihuhwi, Tanga. hyw1b, hyw11a.
-- M. M. Kihere, Tanga. hyw1b.
-- S. M. H. Mdanzi Hanassa (pen names: Mwenye Udhia, Sungura). hyw2a, hyw10a.
-- B. Alli Barabi, Mombasa. hyw6a.
-- Salehe Kibwana (pen name: Kunguru Mwoga), Korogwe. hyw7a, hyw12d.
-
-### Poems of advice and other exchanges, 1936–1949
-
-- Bi Nunu binti Majaliwa, Malangali. hyw12a, in *Mambo Leo*, July 1936.
-- A. M. Sobolwala, Kisarawe, Dar es Salaam. hyw12f, June 1941.
-- Sergeant Petro Mkumbi Polli (pen name: Mkumbi wa Pori), Middle East Forces. hyw12k, hyw12l.
-- Mzee Mkimya Yohana Mbunkuzi, Magila, Muheza. hyw18a, 1949.
-- Shaabani Mussa Mkadaru, Dar es Salaam. hyw19a, 1949.
-- Mmaka Ruga Mwakuluzo, Pongwe, Tanga. hyw21b.
-- George K. Mbaruku, U.M.C.A. Mkunazini, Zanzibar. hyw22a, 1949.
-
-### Drunkenness (*ulevi*), 1947
-
-- Amri Saidi Mwinyigoha. hyw15a.
-- K. Mohamedi Ramadhani (pen name: Chipukizi), Ilala, Dar es Salaam. hyw15a.
-- L. S. Lali, Tanga. hyw16a, in *Mambo Leo*, June 1947.
-
-### Fortune and earnings, 1952
-
-- Iddi Saidi Moyoladi (pen name: Jitu-Geni), Dar es Salaam. hyw22a.
-- Omari Saidi Kindandi. hyw24b.
-- Akilimali Snow White, Ujiji, Kigoma. hyw24b.
-- M. M. Chata. hyw25a, name written by hand over the typed name Omari Shante Mkokwa.
-
-### Unmarried life and marriage (*ujane*), 1958–1960
-
-- P. Mrisho Saidi (pen name: Shindikiza). hyw26a.
-- Shaaban Robert. hyw27a.
-- H. S. Palla wa Mlanzi. hyw27a.
-- Mwinyihatibu Mohamedi. hyw28a.
-- Bi Nuru Binti Mahmoud Hamdouniy (pen name: Mwenye Mgogoro), Dodoma. hyw28a, hyw34a.
-- Mahmoud Hamdouniy (pen name: Jitukali), Dodoma. hyw29a, hyw39b.
-- Khamis Amani Khamis (pen name: Nyamaume), Dodoma. hyw30a, hyw46a.
-- S. C. Gonga, Dar es Salaam. hyw33a, hyw50b.
-- Ramadhani Mwaruka, Maneromango. hyw34b.
-- K. Amri Abedi. hyw37b.
-- H. E. Lambert, Nairobi. hyw37b, two poems, one in the Kiswahili of Lamu.
-
-### Kindness and its place (*wema*), from 1959
-
-- Bi M. P. Khadija Mussa, Mpanda. hyw39a.
-- A. Shabani Mussa (pen name: Utu-Bora), Dodoma. hyw46a.
-- Athumani Saidi Makarani. hyw44b.
-- Amiri A. Sudi (pen name: Anda-Nenga). hyw44b.
-- S. M. Kilunga (pen name: Wako-Wapi), Kilosa. hyw47a.
-- S. H. Selemani Kiwato Masharubu, Dar es Salaam. hyw47a.
-- Omari Athumani Mtengela Mlanzi, Rufiji. hyw48a.
-- S. W. Mohamedi Selemani (pen name: Mtu-Chake), Magomeni, Dar es Salaam. hyw48b.
-- Omari Shante Mkokwa. hyw49b.
-- Rashidi Mfaume (pen name: Chifu-Jaji), Kipawa, Dar es Salaam. hyw50b.
-- Mzee O. O. Mkanyageni. hyw52b.
-- B. A. Mshoro II, Kigoma. hyw55a.
-
-### Cowpeas (*kunde*), 1963–1964
-
-- Ali Salimu (pen name: Jinamizi). hyw58a.
-- Mohamedi Ali (pen name: Mwanafunzi). hyw58a.
-- Adamu Simba (pen name: Vipengele). hyw61b.
-- Riziki Islam Riziki (pen names: Tufani, Kifua Mbele). hyw62a.
-- S. N. Mkwawa (pen name: Vuta-Kamba), Dar es Salaam. hyw62a.
-
-### Poems with stanzaic chaining (*Mashairi ya Vidato*), 1966
-
-- Mathias E. Mnyampala (pen name: Penda-Chako). hyw63b, hyw69b.
-- R. M. Mella (pen name: Moyo-Konde). hyw72a.
-- Issa Omari Kanyunya, Dar es Salaam. hyw73a.
 
 ## Other works by Mathias E. Mnyampala
 
