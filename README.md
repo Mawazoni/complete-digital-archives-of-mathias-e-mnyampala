@@ -1,6 +1,6 @@
 # The Complete Digital Archives of Mathias E. Mnyampala (1917–1969): Description and Inventory
 
-This document describes the complete digital archives of Mathias E. Mnyampala (1917–1969), a Tanzanian poet, writer and jurist who wrote in Kiswahili. The archives were copied in Dodoma, Tanzania, by the French researcher Mathieu Roy, also known as Mawazoni, ORCID [0000-0001-7684-4355](https://orcid.org/0000-0001-7684-4355). They hold 1,674 files, of which 1,668 are images: manuscripts, typescripts, printed booklets, letters, certificates and photographs. In the thesis, the archives are called *Nyaraka za Mathias Mnyampala za Kielektroniki* (NMMK), the electronic records of Mathias Mnyampala. On Zenodo, the community is called *Nyaraka za Kidijiti za Mathias E. Mnyampala*, the digital records of Mathias E. Mnyampala. Both names refer to the same archives.
+This document describes the complete digital archives of Mathias E. Mnyampala (1917–1969), a Tanzanian poet, writer and jurist who wrote in Kiswahili. The archives were copied in Dodoma, Tanzania, by the French researcher Mathieu Roy, also known as Mawazoni, ORCID [0000-0001-7684-4355](https://orcid.org/0000-0001-7684-4355). They hold 1,674 files, of which 1,668 are images: manuscripts, typescripts, printed booklets, letters, certificates and photographs. In the thesis, the archives are called *Nyaraka za Mathias Mnyampala za Kielektroniki* (NMMK). On Zenodo, the community is called *Nyaraka za Kidijiti za Mathias E. Mnyampala*. Both names refer to the same archives.
 
 This is a complete description of the archives, not a complete publication, and no complete publication is planned. Out of consideration for the author's family, the literary texts that have never been distributed are described but not reproduced in full. Only selected documents are available online.
 
@@ -58,7 +58,7 @@ These archives are open to research. Out of consideration for the author's famil
 
 ## Folder tree
 
-The folder names are those given by Mathieu Roy, partly in French. English translations are in parentheses. The archives have 19 folders, and three files stand outside them: the bibliography of Mathias E. Mnyampala, and the two images of the handwritten list by Charles M. Mnyampala.
+The folder names are those given by Mathieu Roy, partly in French. The archives have 19 folders, and three files stand outside them: the bibliography of Mathias E. Mnyampala, and the two images of the handwritten list by Charles M. Mnyampala.
 
 ```text
 Digital archives of Mathias E. Mnyampala  (1,674 files)
@@ -121,62 +121,62 @@ Digital archives of Mathias E. Mnyampala  (1,674 files)
 └── ORODHA2.JPG
 ```
 
-The same folders, with their English translations:
+The same folders, with the French names explained in English:
 
-1. **AZIMIO LA ARUSHA NA MANDIKO MATAKATIFU** (The Arusha Declaration and the Holy Scriptures), code `ala`: 61 files
+1. **AZIMIO LA ARUSHA NA MANDIKO MATAKATIFU**, code `ala`: 61 files
     - files placed directly in this folder, outside its subfolders: 60
     - contenu du dossier original (contents of the original folder): 1
-2. **DIWANI YA LAMBERT** (Lambert's Diwani), code `dyl`: 43 files
-3. **DIWANI YA MNYAMPALA** (Mnyampala's Diwani): 3 files
+2. **DIWANI YA LAMBERT**, code `dyl`: 43 files
+3. **DIWANI YA MNYAMPALA**: 3 files
     - files placed directly in this folder, outside its subfolders: 1
     - DIWANI YA MNYAMPALA (MARY MANGWELA) (poems by Mary Mangwela Mnyampala in the Diwani): 2
 4. **DOCUMENTS ADMINISTRATIFS ET INFO ETAT CIVIL DE MNYAMPALA** (Administrative and civil-status documents): 10 files
-5. **FASILI JOHARI YA MASHAIRI** (Definitions, the Jewel of Poems), code `fjm`: 267 files
+5. **FASILI JOHARI YA MASHAIRI**, code `fjm`: 267 files
     - manuscrit page par page (manuscript, page by page): 115
     - manuscrit deux pages par vue (manuscript, two pages per image): 52
     - premiere_prise_de_vue (first set of photographs): 49
     - tapuscrit (typescript): 51
-6. **HAZINA YA WASHAIRI** (The Treasure of the Poets), code `hyw`: 190 files
+6. **HAZINA YA WASHAIRI**, code `hyw`: 190 files
     - files placed directly in this folder, outside its subfolders: 189
     - couverture (cover): 1
 7. **IMAGES ARCHIVES MNYAMPALA ET CERTIFICATS** (Photographs from the Mnyampala archives and certificates): 124 files
     - files placed directly in this folder, outside its subfolders: 68
     - RETOUCHE (one retouched photograph, kept apart): 1
     - août 08 (August 2008): 55
-8. **KITO CHA HEKIMA II** (Gem of Wisdom II), code `kii`: 29 files
-9. **MAHADHI YA KISWAHILI** (The Rhythm of Kiswahili), code `myk`: 43 files
+8. **KITO CHA HEKIMA II**, code `kii`: 29 files
+9. **MAHADHI YA KISWAHILI**, code `myk`: 43 files
     - files placed directly in this folder, outside its subfolders: 23
     - premiere_prise_de_vue (first set of photographs): 20
-10. **MAISHA NI KUGHARIMIA** (the autobiography), code `mnk`: 154 files
+10. **MAISHA NI KUGHARIMIA**, code `mnk`: 154 files
     - files placed directly in this folder, outside its subfolders: 68
     - deux pages par prise (two pages per image): 40
     - tapuscrit (typescript): 46
-11. **MAISHA YA SHEIKH AMRI ABEDI KALUTA** (The Life of Sheikh Amri Abedi Kaluta), code `mys`: 67 files
+11. **MAISHA YA SHEIKH AMRI ABEDI KALUTA**, code `mys`: 67 files
     - files placed directly in this folder, outside its subfolders: 64
     - contenu du dossier original (contents of the original folder): 3
-12. **MASHAIRI YA HEKIMA NA MALUMBANO YA USHAIRI** (Poems of Wisdom and Poetic Debates), code `myh`: 54 files
+12. **MASHAIRI YA HEKIMA NA MALUMBANO YA USHAIRI**, code `myh`: 54 files
     - Livret imprimé (printed booklet): 13
     - Tapuscrit (typescript): 33
     - Introduction de Julius K. Nyerere et correspondance avec M. E. Mnyampala (introduction by Julius K. Nyerere and correspondence with M. E. Mnyampala): 8
-13. **MASHAIRI YA VIDATO** (poems with stanzaic chaining), code `myv`: 115 files
+13. **MASHAIRI YA VIDATO**, code `myv`: 115 files
     - files placed directly in this folder, outside its subfolders: 21
     - enveloppe complète numérotée (complete envelope, numbered): 47
     - enveloppe complète (complete envelope): 47
 14. **MTEMI MAZENGO IMAGES ET BROCHURE** (Mtemi Mazengo: images and booklet), code `mmd`: 62 files
-15. **NGONJERA ZA UKUTA I** (Ngonjera of UKUTA, Book One): 104 files
-16. **NGONJERA ZA UKUTA KITABU CHA PILI JUU YA AZIMIO LA ARUSHA** (Ngonjera of UKUTA, Book Two, on the Arusha Declaration), code `nII`: 51 files
+15. **NGONJERA ZA UKUTA I**: 104 files
+16. **NGONJERA ZA UKUTA KITABU CHA PILI JUU YA AZIMIO LA ARUSHA**, code `nII`: 51 files
     - files placed directly in this folder, outside its subfolders: 25
     - premiere_prise_de_vue (first set of photographs): 26
-17. **TAALUMA YA KISWAHILI** (A Precis of Kiswahili), code `tyk`: 220 files
+17. **TAALUMA YA KISWAHILI**, code `tyk`: 220 files
     - files placed directly in this folder, outside its subfolders: 51
     - tapuscrit 2 (second typescript): 43
     - manuscrit (manuscript): 74
     - premiere_prise_de_vue (first set of photographs): 28
     - autre tapuscrit (another typescript): 24
-18. **UFASAHA WA KISWAHILI** (The Elegance of Kiswahili), code `uwk`: 47 files
+18. **UFASAHA WA KISWAHILI**, code `uwk`: 47 files
     - files placed directly in this folder, outside its subfolders: 26
     - premiere_prise_de_vue (first set of photographs): 21
-19. **UGOGO NA ARDHI YAKE** (Ugogo and Its Land), code `una`: 27 files
+19. **UGOGO NA ARDHI YAKE**, code `una`: 27 files
 
 ## Leaf codes
 
@@ -202,85 +202,85 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 - Status: listed as unpublished in the thesis (p. 773). Published by Mathieu Roy in 2013, ISBN 979-10-92789-02-7. [Record of the book](https://doi.org/10.5281/zenodo.19738559). [First three pages of the manuscript and cover of the register](https://doi.org/10.5281/zenodo.25774849).
 - Related document: [*Ndwele sii yaniuma*, the complete handwritten poem of March 7, 1969](https://doi.org/10.5281/zenodo.25772584).
 
-### *Ugogo na Ardhi Yake*, Ugogo and Its Land (`una`)
+### *Ugogo na Ardhi Yake* (`una`)
 
 - Text: geography of the Ugogo region, by Mathias E. Mnyampala, dated August 18, 1961.
 - Status: listed as unpublished in the thesis (p. 775). Published in 2014, edited by Aurélia Ferrari and Mathieu Roy, ISBN 979-10-92789-20-1. [Record of the book](https://doi.org/10.5281/zenodo.19738988). [Images of the manuscript on Zenodo](https://doi.org/10.5281/zenodo.25771418).
 
-### *Azimio la Arusha na Maandiko Matakatifu*, The Arusha Declaration and the Holy Scriptures (`ala`)
+### *Azimio la Arusha na Maandiko Matakatifu* (`ala`)
 
 - Text: theologico-political essay by Mathias E. Mnyampala, 1967.
 - Held: typescript, and the letter in which President Julius K. Nyerere advised against publication, August 29, 1968. [Record of the letter](https://doi.org/10.5281/zenodo.25636638).
 - Status: unpublished (thesis, p. 774). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-azimio-la-arusha).
 
-### *Hazina ya Washairi*, The Treasure of the Poets (`hyw`)
+### *Hazina ya Washairi* (`hyw`)
 
-- Text: poems by several poets, collected and commented on by Mathias E. Mnyampala. His preface, dated February 14, 1966, says that they were composed between 1935 and 1965 and copied from newspapers with their agreement. He adds poems of his own, with stanzaic chaining (*Mashairi ya Vidato*), and a glossary.
+- Text: poems by several poets, collected and commented on by Mathias E. Mnyampala. His preface, dated February 14, 1966, says that they were composed between 1935 and 1965 and copied from newspapers with their agreement. He adds poems of his own, *Mashairi ya Vidato*, and a glossary.
 - Held: typescript.
 - Status: unpublished (thesis, p. 774). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-hazina-ya-washairi).
 
-### *Mahadhi ya Kiswahili*, The Rhythm of Kiswahili (`myk`)
+### *Mahadhi ya Kiswahili* (`myk`)
 
 - Text: poetry by Mathias E. Mnyampala, dated January 12, 1967.
 - Status: unpublished (thesis, p. 774). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771956).
 
-### *Mashairi ya Vidato*, poems with stanzaic chaining (`myv`)
+### *Mashairi ya Vidato* (`myv`)
 
 - Text: poems by Mathias E. Mnyampala, 1966 and 1967. One leaf, *Mwungwana*, is by Romuald M. Mella.
 - Held: typescript leaves, from one envelope.
 - Status: unpublished (thesis, p. 774). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-mashairi-ya-vidato).
 
-### *Ufasaha wa Kiswahili*, The Elegance of Kiswahili (`uwk`)
+### *Ufasaha wa Kiswahili* (`uwk`)
 
 - Text: treatise on style by Mathias E. Mnyampala, intended for schools, dated November 25, 1968. The title page bears the number II.
 - Status: unpublished (thesis, p. 774). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-ufasaha-wa-kiswahili).
 
-### *Taaluma ya Kiswahili*, A Precis of Kiswahili (`tyk`)
+### *Taaluma ya Kiswahili* (`tyk`)
 
 - Text: dictionary of poetry by Mathias E. Mnyampala. The title page mentions Mpanda, Tanganyika.
 - Held: manuscript and several typescripts.
 - Status: the thesis supposes that it was published, after Mulokozi and Sengo (1995, pp. 47–48); edition not seen (p. 769, note 290). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771949).
 
-### *Fasili Johari ya Mashairi*, Definitions, the Jewel of Poems (`fjm`)
+### *Fasili Johari ya Mashairi* (`fjm`)
 
 - Text: treatise on poetry by Mathias E. Mnyampala.
 - Held: manuscript and typescript.
 - Status: published in 1964, Dar es Salaam, printed by Thakers, 83 pp. (thesis, p. 769). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771920).
 
-### *Mashairi ya Hekima na Malumbano ya Ushairi*, Poems of Wisdom and Poetic Debates (`myh`)
+### *Mashairi ya Hekima na Malumbano ya Ushairi* (`myh`)
 
 - Text: poems by several poets, collected by Mathias E. Mnyampala, with an introduction by Julius K. Nyerere.
 - Held: typescript, printed booklet (myhp), introduction (myhp_jkn) and Mnyampala's reply to Nyerere (myhp_mem).
 - Status: published at the author's expense, printed by Thakers, Dar es Salaam, around 1965 (thesis, p. 769, note 288). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25772049).
 
-### *Kito cha Hekima II*, Gem of Wisdom II (`kii`)
+### *Kito cha Hekima II* (`kii`)
 
 - Text: proverbs with explanations, by Mathias E. Mnyampala. The title page announces 386 proverbs. The preface is dated January 1969.
 - Status: published according to the thesis (p. 771, note 293); edition not seen. [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771997).
 
-### *Diwani ya Lambert*, Lambert's Diwani (`dyl`)
+### *Diwani ya Lambert* (`dyl`)
 
 - Text: poems by Harold E. Lambert, revised and commented on by Mathias E. Mnyampala.
-- Status of the book: *Diwani ya Lambert*, Lambert's Diwani, was published in 1971 by the East African Literature Bureau, Nairobi, xii-50 pp., edited by Mathias E. Mnyampala.
+- Status of the book: *Diwani ya Lambert* was published in 1971 by the East African Literature Bureau, Nairobi, xii-50 pp., edited by Mathias E. Mnyampala.
 - Held: the archives hold something different, the typescript corrected by Mathias E. Mnyampala before publication. This corrected typescript has not been published. It is listed with the unpublished works in the thesis (p. 775). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25771883).
 
-### *Maisha ya Sheikh Amri Abedi Kaluta*, The Life of Sheikh Amri Abedi Kaluta (`mys`)
+### *Maisha ya Sheikh Amri Abedi Kaluta* (`mys`)
 
 - Text: biography by Mathias E. Mnyampala. The preface is dated July 8, 1967.
 - Status: published in 2011 as *Historia ya Hayati Sheikh Kaluta Amri Abedi (1924-1964)*, Ahmadiyya Printing Press, Dar es Salaam, 109 pp. Charles M. Mnyampala decided to look for the Sheikh's descendants, and Mathieu Roy accompanied him in this search (thesis, p. 772, note 295). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25772038).
 
-### *Historia ya Maisha ya Mtemi Mazengo wa Dodoma*, The Life of Mtemi Mazengo of Dodoma (`mmd`)
+### *Historia ya Maisha ya Mtemi Mazengo wa Dodoma* (`mmd`)
 
 - Text: historical essay by Mathias E. Mnyampala on the ruler (*mtemi*) of Dodoma. The introduction is dated April 18, 1967.
 - Held: typescript, booklet and photographs.
 - Status: self-published according to the thesis (p. 772, note 296). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-mtemi-mazengo).
 
-### *Ngonjera za UKUTA*, dialogue poems, Books One and Two (`nII` for Book Two)
+### *Ngonjera za UKUTA*, Books One and Two (`nII` for Book Two)
 
-- Text: dialogue poems (*ngonjera*) by Mathias E. Mnyampala. UKUTA is the association for the standardization of Kiswahili and poetry in Tanzania.
+- Text: *ngonjera* by Mathias E. Mnyampala. UKUTA is the association for the standardization of Kiswahili and poetry in Tanzania.
 - Status: published by Oxford University Press, Dar es Salaam, in 1970 and 1971 (thesis, p. 770). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-ngonjera). [Description of the folder on Zenodo](https://doi.org/10.5281/zenodo.25772083).
 
-### *Diwani ya Mnyampala*, Mnyampala's Diwani (no code)
+### *Diwani ya Mnyampala* (no code)
 
 - Text: poems by Mathias E. Mnyampala. The Diwani includes poems by his wife, Mary Mangwela Mnyampala, whose pen name is Wastara.
 - Held: typescripts of the poems by Mary Mangwela Mnyampala. [Record of these typescripts](https://zenodo.org/records/20068883).
@@ -292,18 +292,18 @@ Two folders are not tied to one work. The first holds photographs, certificates 
 
 These titles are listed in the thesis (pp. 768–773). The archives have no folder for them.
 
-- *Waadhi wa Ushairi* (Poetic Exhortation), 1965, Dar es Salaam, East African Literature Bureau, 87 pp., preface by K. Amri Abedi.
-- *Utenzi wa Injili Takatifu* (Epic of the Holy Gospels), around 1967, Ndanda Mission Press.
-- *Utenzi wa Zaburi* (Epic of the Psalms), around 1965, Ndanda Mission Press.
-- *Mbinu za Ujamaa* (Strategies of Ujamaa), no date, Ndanda Mission Press.
-- *Umoja ni Ngome Yetu* (Unity Is Our Fortress), not seen. It is said to be kept in the archives of the party *Chama Cha Mapinduzi* in Dar es Salaam.
-- *Sikilizeni Hekima: Methali na Mawaidha* (Listen to Wisdom: Proverbs and Advice), 1967, Ndanda Mission Press, 31 pp.
-- *Kito cha Hekima pamoja na Maelezo, Sehemu ya Kwanza* (Gem of Wisdom with Explanations, Part One), no date given, Tanzania Longman Limited, 89 pp.
-- *Kisa cha Mrina Asali na Wenzake Wawili* (The Story of the Honey Gatherer and His Two Companions), 1961, Dar es Salaam, Eagle Press, 77 pp.
-- *Kisa cha Bahati na Wazazi Wake* (The Story of Bahati and His Parents), 1967, Ndanda Mission Press, 59 pp.
-- *Historia ya Kiswahili* (History of Kiswahili), 1977, with Shihabuddin Chiraghdin, Nairobi, Oxford University Press, 89 pp.
-- *Historia, Mila, na Desturi za Wagogo wa Tanganyika* (History, Customs, and Traditions of the Wagogo of Tanganyika), 1954, Kampala, Eagle Press, 116 pp. English translation by Gregory H. Maddox: *The Gogo: History, Customs, and Traditions*, 1995, Armonk, N.Y., M. E. Sharpe, 149 pp.
-- *Mmela Nthundwe* and *Zimbazi za Cigogo* (Gogo Proverbs), two books in Cigogo, not seen. They are known only through Charles M. Mnyampala.
+- *Waadhi wa Ushairi*, 1965, Dar es Salaam, East African Literature Bureau, 87 pp., preface by K. Amri Abedi.
+- *Utenzi wa Injili Takatifu*, around 1967, Ndanda Mission Press.
+- *Utenzi wa Zaburi*, around 1965, Ndanda Mission Press.
+- *Mbinu za Ujamaa*, no date, Ndanda Mission Press.
+- *Umoja ni Ngome Yetu*, not seen. It is said to be kept in the archives of the party *Chama Cha Mapinduzi* in Dar es Salaam.
+- *Sikilizeni Hekima: Methali na Mawaidha*, 1967, Ndanda Mission Press, 31 pp.
+- *Kito cha Hekima pamoja na Maelezo, Sehemu ya Kwanza*, no date given, Tanzania Longman Limited, 89 pp.
+- *Kisa cha Mrina Asali na Wenzake Wawili*, 1961, Dar es Salaam, Eagle Press, 77 pp.
+- *Kisa cha Bahati na Wazazi Wake*, 1967, Ndanda Mission Press, 59 pp.
+- *Historia ya Kiswahili*, 1977, with Shihabuddin Chiraghdin, Nairobi, Oxford University Press, 89 pp.
+- *Historia, Mila, na Desturi za Wagogo wa Tanganyika*, 1954, Kampala, Eagle Press, 116 pp. English translation by Gregory H. Maddox: *The Gogo: History, Customs, and Traditions*, 1995, Armonk, N.Y., M. E. Sharpe, 149 pp.
+- *Mmela Nthundwe* and *Zimbazi za Cigogo*, two books in Cigogo, not seen. They are known only through Charles M. Mnyampala.
 
 ## Differences between the sources
 

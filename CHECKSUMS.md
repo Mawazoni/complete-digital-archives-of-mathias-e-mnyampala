@@ -267,7 +267,7 @@ https://doi.org/10.5281/zenodo.25770694
 - P1000821.JPG: `a07919551c2c4b6a542c7aea018c8e0884a640e764f843b1ae0b858f1d040eda`
 - P1000822.JPG: `c33de4d117ad6dfd66a5b273bf5f0e2263ba8bce1acf4b7f403962ccf5c3bd0a`
 
-## *Msanii wa Taifa*, "National Artist," 1987
+## *Msanii wa Taifa*, 1987
 
 https://doi.org/10.5281/zenodo.25770742
 
