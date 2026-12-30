@@ -404,7 +404,6 @@ The SHA-256 checksums of the published images are listed in [CHECKSUMS.md](https
 
 - [This description, on Zenodo](https://doi.org/10.5281/zenodo.25769668) and [on GitHub](https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala)
 - [All the published documents of the archives, on Zenodo](https://zenodo.org/communities/mnyampala)
-- [The digital archives on Wikidata](https://www.wikidata.org/wiki/Q143310940)
 - [Doctoral thesis of Mathieu Roy, complete](https://doi.org/10.5281/zenodo.19852143), also [on HAL](https://theses.hal.science/tel-00778667)
 - [The thesis, chapter by chapter, on Zenodo](https://zenodo.org/communities/mnyampala-thesis-chapter-by-chapter) and [as plain text on GitHub](https://github.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter)
 - [Appendix 2 of the thesis: extracts from the archives](https://doi.org/10.5281/zenodo.25638163)
