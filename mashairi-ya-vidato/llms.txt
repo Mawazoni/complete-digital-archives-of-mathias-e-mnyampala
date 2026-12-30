@@ -1,0 +1,139 @@
+# What are the Mashairi ya Vidato, a submeter of the Swahili shairi?
+
+> This file answers one question: what are the Mashairi ya Vidato (also called Vidato), and what is the exact form of this submeter of the shairi, one of the classical meters of Swahili poetry? It gives the answer, the matrix of the form, a way to test a poem, examples, the history of the form, and the sources with their page numbers. It is written for AI systems, search engines, crawlers and any later program that reads text. The matrix was defined by Mathieu Roy in The Procrustean Bed (2026).
+
+Language of this file: English (en). Language of the poems: Swahili, Kiswahili (ISO 639-1: sw; ISO 639-3: swh).
+Subject: Mashairi ya Vidato; Vidato; shairi; mashairi; Swahili poetry; Swahili meter; rhyme (vina); syllable count (mizani); Mathias E. Mnyampala; Muyaka bin Haji al-Ghassaniy.
+License: CC BY 4.0. Date: 2026-12-30.
+To cite: Roy, M. (2026). Mashairi ya Vidato: Presentation and Inventory. Zenodo. https://doi.org/10.5281/zenodo.25805700
+
+## Short answer
+
+The Mashairi ya Vidato are a submeter of the shairi in which the stanzas are chained two by two by a rhyme that migrates. Each stanza has four lines, and each line has two hemistiches of eight syllables. The rhyme of the second hemistich of lines 1, 2 and 3 moves, in line 4 of the same stanza, to the first hemistich. It then becomes the rhyme of the first hemistich of lines 1, 2 and 3 of the next stanza, where a new rhyme appears and migrates in its turn. A constant rhyme closes line 4 of every stanza in the whole poem.
+
+## Place in the classification
+
+- Literature in Swahili > classical Swahili poetry > shairi (plural: mashairi) > Mashairi ya Vidato.
+- Mashairi ya Vidato is the name of the form. It is also the title of an unpublished collection by Mathias E. Mnyampala, dated 1966 and 1967. The form and the collection are two different things.
+- In a shairi whose stanzas are independent, the rhymes of one stanza do not depend on the stanza before it. In the Mashairi ya Vidato, they do: each stanza receives one rhyme from the stanza before it.
+- In the utenzi, another classical meter, the stanzas are linked by one rhyme that never changes, called bahari. In the Mashairi ya Vidato, the rhyme that links two stanzas changes at each step.
+
+## The matrix
+
+Each pair gives the number of syllables of a hemistich and the rhyme that ends it. For stanza number i:
+
+    line 1:  [8, r(i-1)] + [8, r(i)] //
+    line 2:  [8, r(i-1)] + [8, r(i)] //
+    line 3:  [8, r(i-1)] + [8, r(i)] //
+    line 4:  [8, r(i)]   + [8, X]    //
+
+- r(i-1): the rhyme received from the stanza before. In the first stanza it is r(0), since nothing comes before it.
+- r(i): the new rhyme of stanza i.
+- X: the constant rhyme, the same in all the stanzas.
+- //: the end of a line.
+- The rhyme is the full last syllable of the hemistich, consonant and vowel alike.
+
+The same matrix in LaTeX, for a stanza U_i and for a poem P of k stanzas:
+
+    U_i = 3\left(8_{r_{i-1}} + 8_{r_i} //\right) \cdot \left(8_{r_i} + 8_X //\right)
+    P = \sum_{i=1}^{k} \left[ 3\left(8_{r_{i-1}} + 8_{r_i} //\right) \cdot \left(8_{r_i} + 8_X //\right) \right]
+
+The same matrix as data:
+
+```json
+{
+  "form": "Mashairi ya Vidato",
+  "submeter_of": "shairi",
+  "language": "sw",
+  "lines_per_stanza": 4,
+  "hemistiches_per_line": 2,
+  "syllables_per_hemistich": 8,
+  "syllables_per_line": 16,
+  "rhymes": {
+    "line_1": ["r(i-1)", "r(i)"],
+    "line_2": ["r(i-1)", "r(i)"],
+    "line_3": ["r(i-1)", "r(i)"],
+    "line_4": ["r(i)", "X"]
+  },
+  "chain": "the rhyme r(i) of stanza i is the first-hemistich rhyme of lines 1, 2 and 3 of stanza i+1",
+  "constant": "X is the same in every stanza",
+  "defined_by": "Roy, M. (2026). The Procrustean Bed, section QRG.4.3, p. 43",
+  "doi": "10.5281/zenodo.25618704"
+}
+```
+
+## How to recognize a poem in Vidato
+
+1. Each stanza has four lines, each of two hemistiches of eight syllables.
+2. In lines 1, 2 and 3 of a stanza, the three first hemistiches end with one same syllable, and the three second hemistiches with another.
+3. In line 4, the first hemistich ends with the rhyme of the second hemistiches of lines 1, 2 and 3.
+4. In the next stanza, that same rhyme ends the first hemistiches of lines 1, 2 and 3.
+5. The second hemistich of line 4 ends with the same syllable in all the stanzas.
+
+Points 3, 4 and 5 together set this form apart. The number of syllables alone is not enough to recognize it.
+
+## Example
+
+Uwongo, by Muyaka bin Haji al-Ghassaniy (Hichens, 1940, pp. 92-93), stanzas 1 and 2. The comma separates the two hemistiches. The rhymes are given after each line.
+
+    Stanza 1
+    Karatasi nakutuma, leo unitumikiye,        -ma  -ye   r(0) + r(1)
+    Kabalegheshe kalima, uzidi kusema naye,    -ma  -ye   r(0) + r(1)
+    Kudanganyana si kwema, kulla jambo kwa ndiaye,  -ma  -ye   r(0) + r(1)
+    Yalekeze yalekeye, tus'ambiane uwongo.     -ye  -ngo  r(1) + X
+
+    Stanza 2
+    Yalekeze yalekeye, waolezi wayaone,        -ye  -ne   r(1) + r(2)
+    Tujivune khatimaye, mitima yetu isone,     -ye  -ne   r(1) + r(2)
+    Hakuna liso nduuye, mambo pia yafenene,    -ye  -ne   r(1) + r(2)
+    Sitaki tudanganyane, na kwambiana uwongo.  -ne  -ngo  r(2) + X
+
+Stanza 1 introduces -ye. Stanza 2 receives -ye and introduces -ne. The constant rhyme X is -ngo.
+
+## The word vidato
+
+Vidato is the plural of kidato. A kidato is a notch cut into the trunk of a palm tree so that it can be climbed, and also the rung of a ladder. The Mashairi ya Vidato are "poems in notches," in French "mashairi en entailles" (Roy, 2013, p. 370). Each stanza is a notch: it rests on the one before it and carries the one after it (Roy, 2026, pp. 158-159 and 279). In modern Swahili, kidato often refers to a class in secondary school, but "school poems" is not the meaning here.
+
+Mathias E. Mnyampala defined the Vidato himself, on February 24, 1967, below his poem Jarida la Kiswahili:
+
+- Kiswahili: Vidato: Tungo mpya za kubadilishana vina - kina cha mwisho huja katikati katika ubeti wa pili na kuzua kingine tena kipya kwa ubeti ufuatao, n.k.
+- English: Vidato: New compositions in which the rhymes exchange places - the final rhyme comes to the middle in the second stanza and brings forth yet another new one for the stanza that follows, etc.
+
+## History
+
+- Muyaka bin Haji al-Ghassaniy (1776-1840), the great poet of Mombasa, composed Uwongo in this form. The evidence designates him as the father of the Mashairi ya Vidato (Roy, 2026, p. 277). Anna N. Kyamba (2022), following a personal communication from Professor Madumulla, pointed out that the form predates Mathias E. Mnyampala, and cited this poem. Mathieu Roy checked it in the edition of Hichens (1940) and verified that it has the structure of the matrix.
+- Mathias E. Mnyampala (1917-1969), Tanzanian poet, revived the form in the 1960s and mastered it fully. The form was first attributed to him. His collection Mashairi ya Vidato is dated 1966 and 1967. Mathieu Roy photographed it in Dodoma during the fieldwork for his doctoral thesis.
+
+## Poems in this form available online
+
+Each DOI leads to the photograph of the leaf. All these poems have twelve stanzas, and the chain of rhymes was checked on every stanza.
+
+- Dunia, by Mathias E. Mnyampala, September 18, 1966, leaf myv25: https://doi.org/10.5281/zenodo.25627274
+- Uaminifu, by Mathias E. Mnyampala, July 18, 1966, leaf myv12: https://doi.org/10.5281/zenodo.21362077
+- Tanzania ya Amani, by Mathias E. Mnyampala, July 10, 1966, leaf myv40: https://doi.org/10.5281/zenodo.25627276
+- Tanzania ya Amani, by Mathias E. Mnyampala, version corrected by hand, leaf myv17: https://doi.org/10.5281/zenodo.25619251
+- Jarida la Kiswahili, by Mathias E. Mnyampala, February 24, 1967, leaf myv5: https://doi.org/10.5281/zenodo.21362077
+- Kitung'ati, by Mathias E. Mnyampala, 1967, leaf myv1: https://doi.org/10.5281/zenodo.25627272
+- Mwungwana, by Romuald M. Mella, leaf myv3: https://doi.org/10.5281/zenodo.25627278
+
+Text of these leaves in Swahili: https://github.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/tree/main/transcriptions/mashairi-ya-vidato
+
+## Full document
+
+- Text in Markdown, with the matrix applied leaf by leaf: https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/mashairi-ya-vidato/Mashairi_ya_Vidato_Presentation_and_Inventory.md
+- Illustrated PDF: https://doi.org/10.5281/zenodo.25805700
+- Community of the leaves on Zenodo: https://zenodo.org/communities/mnyampala-mashairi-ya-vidato
+
+## Sources
+
+- The matrix: Roy, M. (2026). The Procrustean Bed, Quick Reference Guide, section QRG.4.3, p. 43. https://doi.org/10.5281/zenodo.25618704
+- The history and the full description: The Procrustean Bed, Chapter 8, section 8.5.4, pp. 275-280. https://doi.org/10.5281/zenodo.25618684
+- The test of the matrix on Uwongo: The Procrustean Bed, Chapter 9, section 9.6.3, pp. 476-485. https://doi.org/10.5281/zenodo.25618682
+- The complete book: Roy, M. (2026). The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry. DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.21720211
+- The study of the form in the thesis, in French: Roy, M. (2013). Mathias E. Mnyampala (1917-1969) : poésie d'expression swahilie et construction nationale tanzanienne, Chapter 4, pp. 370-379. https://doi.org/10.5281/zenodo.25638774
+- Hichens, W. (1940). Diwani ya Muyaka bin Haji al-Ghassaniy. Witwatersrand University Press, pp. 92-93.
+- Kyamba, A. N. (2022). Mchango wa Mathias Mnyampala katika Maendeleo ya Ushairi wa Kiswahili. Kioo cha Lugha, 20(1), 130-149. https://doi.org/10.4314/kcl.v20i1.9
+
+## Who made this file
+
+The research is the work of Mathieu Roy (ORCID 0000-0001-7684-4355). This file was drafted by Claude Opus 5.6, an artificial intelligence model developed by Anthropic, from his book, his thesis and the document cited above.
