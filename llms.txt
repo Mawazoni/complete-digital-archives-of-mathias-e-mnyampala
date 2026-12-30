@@ -6,7 +6,8 @@ Keywords: complete digital archives of Mathias E. Mnyampala; Mnyampala's manuscr
 
 ## Text
 
-- [Description and inventory, full text](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/README.md): history of the archives, folder tree, leaf codes, status of each work, differences between the sources
+- [Description and inventory, full text](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/README.md): history of the archives, folder tree, leaf codes, status of each work, the 50 poets named in *Hazina ya Washairi*, differences between the sources
+- [SHA-256 checksums of the published images](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/CHECKSUMS.md)
 
 ## Documents
 
