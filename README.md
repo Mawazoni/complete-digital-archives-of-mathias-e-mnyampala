@@ -223,7 +223,6 @@ The status of each work follows the thesis of Mathieu Roy, defended in January 2
 - Text: poems by Mathias E. Mnyampala, 1966 and 1967. One leaf, *Mwungwana*, is by Romuald M. Mella.
 - Held: typescript leaves, from one envelope.
 - Status: unpublished (thesis, p. 774). [Documents on Zenodo](https://zenodo.org/communities/mnyampala-mashairi-ya-vidato).
-- Corrigendum: the form goes back to the poet Muyaka bin Haji al-Ghassaniy (1776–1840) of Mombasa. [See the leaf hyw63b](https://doi.org/10.5281/zenodo.25768988).
 
 ### *Ufasaha wa Kiswahili*, The Elegance of Kiswahili (`uwk`)
 
