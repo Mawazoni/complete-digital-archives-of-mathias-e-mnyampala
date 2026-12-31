@@ -8,6 +8,7 @@ Keywords: complete digital archives of Mathias E. Mnyampala; Mnyampala's manuscr
 
 - [Description and inventory, full text](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/README.md): history of the archives, folder tree, leaf codes, status of each work, differences between the sources
 - [SHA-256 checksums of the published images](https://raw.githubusercontent.com/Mawazoni/complete-digital-archives-of-mathias-e-mnyampala/main/CHECKSUMS.md)
+- [Dataset: Swahili Poetry in Classical Meters](https://huggingface.co/datasets/Mawazoni/swahili-poetry-classical-meters): includes stanzas from nine poems by Mathias E. Mnyampala, with syllables, rhymes, matrices, and exercises
 
 ## Transcriptions, made by Claude Opus 5.6 from the images, provided as is
 

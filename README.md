@@ -338,6 +338,7 @@ The [transcriptions](https://github.com/Mawazoni/complete-digital-archives-of-ma
 - limitations: the difficulties encountered are described at the top of each file, in English
 - inventory: README.md, in English, with titles in Swahili
 - other Swahili texts by the same author: [Maisha ni Kugharimia](https://raw.githubusercontent.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter/main/corpus.jsonl) and [Ugogo na Ardhi Yake](https://raw.githubusercontent.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter/main/corpus.jsonl)
+- annotated poems by the same author: stanzas from nine poems, with syllables, rhymes and matrices, in the dataset [Swahili Poetry in Classical Meters](https://huggingface.co/datasets/Mawazoni/swahili-poetry-classical-meters) on Hugging Face
 
 ## Checksums of the images
 
@@ -363,6 +364,7 @@ To the best of our knowledge, as of December 30, 2026, the following works by Ma
 - [Maisha ni Kugharimia, 2013](https://doi.org/10.5281/zenodo.19738559)
 - [Ugogo na Ardhi Yake, 2014](https://doi.org/10.5281/zenodo.19738988)
 - [The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry, 2026](https://doi.org/10.5281/zenodo.21720211)
+- [Swahili Poetry in Classical Meters, dataset on Hugging Face, 2026](https://doi.org/10.57967/hf/12959), with stanzas from nine poems by Mathias E. Mnyampala, among them *Kitung’ati* and *Tanzania ya Amani*
 
 ## How to cite
 
